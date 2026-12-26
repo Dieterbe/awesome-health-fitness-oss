@@ -67,6 +67,7 @@ Let me know via an issue or PR why you believe a project should be added / (re)m
 | Waistline | Android app to track food, calorie intake and weight | JS, Cordova, Framework7 | [GH](https://github.com/davidhealey/waistline) | GPL-3.0 |
 | Workout time! | app for managing and performing conditioning workouts | Flutter | [GL](https://gitlab.com/ideotec/workouttime), [f-droid](https://f-droid.org/packages/es.ideotec.workouttime/) | GPL v3 |
 | SparkyFitness | AI powered self-hosted nutrition tracker & planner for families | Typescript, node, postgres | [GH](https://github.com/CodeWithCJ/SparkyFitness) | custom non-commercial |
+| MójTrening | Offline-first workout tracker PWA with 3D animated demos of 38 exercises (muscle highlighting), interactive 360° 3D muscle recovery map, custom plans, rest timer and body measurements - no ads, PL/EN | JS, Three.js | [GH](https://github.com/sellthenews/mojtrening), [home](https://sellthenews.github.io/mojtrening/) | AGPL-3 |
 
 ## Finding more health & fitness Free/Open Source projects
 
