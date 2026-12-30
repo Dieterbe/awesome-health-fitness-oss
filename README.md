@@ -58,6 +58,7 @@ Let me know via an issue or PR why you believe a project should be added / (re)m
 | Kenko | Beatiful Workout builder and logger (no stats/viz/progressions) | Kotlin | [GH](https://github.com/Iamlooker/Kenko) | GPL-3 |
 | NeverSkip | polished workout planner and tracker (commercial app) | Flutter, firebase | [GH](https://github.com/NeXTormer/NeverSkip) | AGPL-3 |
 | OpenNutriTracker | nutrition tracking, barcode scanning backed by OFF and USDA | Flutter | [GH](https://github.com/simonoppowa/OpenNutriTracker) |
+| OpenStretch | Guided stretching with a 3D figure. Pick the minutes and body areas, and a timer runs through the routine by itself. No account, works offline | JS, WebGL, no dependencies | [GH](https://github.com/cedric-scheerlinck/openstretch), [home](https://www.cedricscheerlinck.com/openstretch/) | MIT |
 | openWorkout | Simple conditioning workout trainer that puts your privacy first, with pre-configured workout plans | Java | [GH](https://github.com/oliexdev/openWorkout) | GPL-3.0 |
 | OpenTrackers | Workout, calorie, task tracker for iOS and apple watch | Swift | [GH](https://github.com/open-trackers) | MPL |
 | runTrack | track runs, calculate stats and show on google maps, also tracks with app closed | Jetpack compose, Kotlin | [GH](https://github.com/sDevPrem/run-track) | Apache2.0 |
